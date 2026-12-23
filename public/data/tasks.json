@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "TASK-001",
+    "title": "Complete React coursework",
+    "description": "Develop the Personal Task Manager application for Advanced Client-Side Development.",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2027-01-05",
+    "createdAt": "2026-12-20T09:00:00.000Z",
+    "updatedAt": "2026-12-23T10:30:00.000Z"
+  },
+  {
+    "id": "TASK-002",
+    "title": "Review TypeScript concepts",
+    "description": "Revise interfaces, types, generics and utility types.",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-12-27",
+    "createdAt": "2026-12-21T08:00:00.000Z",
+    "updatedAt": "2026-12-21T08:00:00.000Z"
+  },
+  {
+    "id": "TASK-003",
+    "title": "Prepare project documentation",
+    "description": "Document the project architecture and implementation decisions.",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2026-12-22",
+    "createdAt": "2026-12-18T08:00:00.000Z",
+    "updatedAt": "2026-12-22T14:00:00.000Z"
+  },
+  {
+    "id": "TASK-004",
+    "title": "Study React Router",
+    "description": "Understand routes, nested routes and protected routes.",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-12-29",
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "TASK-005",
+    "title": "Complete weekly assignment",
+    "description": "Finish and submit the weekly programming assignment.",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-12-26",
+    "createdAt": "2026-12-19T11:00:00.000Z",
+    "updatedAt": "2026-12-23T12:00:00.000Z"
+  },
+  {
+    "id": "TASK-006",
+    "title": "Organize study materials",
+    "description": "Arrange lecture notes and practical exercises.",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2026-12-21",
+    "createdAt": "2026-12-17T09:00:00.000Z",
+    "updatedAt": "2026-12-21T16:00:00.000Z"
+  },
+  {
+    "id": "TASK-007",
+    "title": "Review database concepts",
+    "description": "Revise database normalization and SQL queries.",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-12-30",
+    "createdAt": "2026-12-23T08:00:00.000Z",
+    "updatedAt": "2026-12-23T08:00:00.000Z"
+  },
+  {
+    "id": "TASK-008",
+    "title": "Prepare presentation slides",
+    "description": "Create slides for the upcoming project presentation.",
+    "status": "in-progress",
+    "priority": "medium",
+    "dueDate": "2026-12-28",
+    "createdAt": "2026-12-20T13:00:00.000Z",
+    "updatedAt": "2026-12-23T09:00:00.000Z"
+  },
+  {
+    "id": "TASK-009",
+    "title": "Test application responsiveness",
+    "description": "Check the application layout on mobile and desktop screen sizes.",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2027-01-03",
+    "createdAt": "2026-12-23T09:00:00.000Z",
+    "updatedAt": "2026-12-23T09:00:00.000Z"
+  },
+  {
+    "id": "TASK-010",
+    "title": "Review project requirements",
+    "description": "Verify that all coursework requirements are covered.",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-16T09:00:00.000Z",
+    "updatedAt": "2026-12-20T15:00:00.000Z"
+  }
+]
