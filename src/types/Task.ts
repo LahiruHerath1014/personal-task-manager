@@ -8,9 +8,9 @@ export interface Task {
   description: string
   status: TaskStatus
   priority: TaskPriority
-  dueDate: Date
-  createdAt: Date
-  updatedAt: Date
+  dueDate: String
+  createdAt: String
+  updatedAt: String
 }
 
 export type CreatetaskInput = Omit<Task, 'id' | 'createdAt' | 'updatedAt'>;
