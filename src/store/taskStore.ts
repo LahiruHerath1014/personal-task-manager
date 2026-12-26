@@ -16,7 +16,7 @@ interface TaskStore {
     updateTask: (id: string, updatedTask: UpdateTaskInput) => void
     deleteTask: (id: string) => void
 }
-
+ 
 export const useTaskStore = create<TaskStore>((set) => ({
     tasks: [],
     isLoading: false,
