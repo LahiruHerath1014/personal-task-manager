@@ -16,7 +16,7 @@ export default function Dashboard() {
   const overdue = tasks.filter(
     (task) =>
       task.status !== 'completed' &&
-      new Date(task.dueDate) < new Date(new Date().toDateString()),
+      new Date(task.dueDate.toString()) < new Date(new Date().toDateString()),
   ).length
 
   const stats = [
@@ -27,7 +27,7 @@ export default function Dashboard() {
   ]
 
   const recentTasks = [...tasks]
-    .sort((a, b) => b.updatedAt.getTime() - a.updatedAt.getTime())
+    .sort((a, b) => new Date(b.updatedAt.toString()).getTime() - new Date(a.updatedAt.toString()).getTime())
     .slice(0, 5)
 
   if (isLoading) {
@@ -98,13 +98,7 @@ export default function Dashboard() {
                 <div className="recent-task" key={task.id}>
                   <div className="recent-task-main">
                     <strong>{task.title}</strong>
-                    <span>
-                        Due {task.dueDate.toLocaleDateString('en-US', {
-                            year: 'numeric',
-                            month: 'short',
-                            day: 'numeric',
-                        })}
-                    </span>
+                    <span>Due {task.dueDate}</span>
                   </div>
                   <span className={`status-badge ${task.status}`}>
                     {task.status.replace('-', ' ')}

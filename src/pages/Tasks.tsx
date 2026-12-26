@@ -10,7 +10,7 @@ const emptyForm: CreatetaskInput = {
   description: '',
   status: 'pending',
   priority: 'medium',
-  dueDate: new Date(),
+  dueDate: '',
 }
 
 export default function Tasks() {
@@ -24,7 +24,7 @@ export default function Tasks() {
   const [priorityFilter, setPriorityFilter] = useState('all')
   const [showForm, setShowForm] = useState(false)
   const [editingTask, setEditingTask] = useState<Task | null>(null)
-  const [form, setForm] = useState<CreateTaskInput>(emptyForm)
+  const [form, setForm] = useState<CreatetaskInput>(emptyForm)
   const [formError, setFormError] = useState('')
 
 
@@ -301,7 +301,7 @@ export default function Tasks() {
               <input
                 id="task-due-date"
                 type="date"
-                value={form.dueDate}
+                value={form.dueDate.toString()}
                 onChange={(event) => setForm({ ...form, dueDate: event.target.value })}
                 required
               />
@@ -355,7 +355,7 @@ function TaskCard({ task, onEdit, onDelete }: TaskCardProps) {
           {task.status.replace('-', ' ')}
         </span>
         <span>
-            Due {task.dueDate.toLocaleDateString('en-US', {
+            Due {new Date(task.dueDate.toString()).toLocaleDateString('en-US', {
                 year: 'numeric',
                 month: 'short',
                 day: 'numeric',
