@@ -1,5 +1,5 @@
 import { HashRouter, Routes, Route } from 'react-router-dom'
-import AppLayout from './components/AppLayout'
+import AppLayout from './components/Applayout'
 import ProtectedRoute from './components/ProtectedRoute'
 import Dashboard from './pages/Dashboard'
 import Tasks from './pages/Tasks'
