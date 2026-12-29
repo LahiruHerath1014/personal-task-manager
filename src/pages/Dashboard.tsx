@@ -51,10 +51,10 @@ export default function Dashboard() {
     <div className="page-container">
       <header className="page-header">
         <div>
-          <p className="eyebrow">OVERVIEW</p>
+          {/*<p className="eyebrow">OVERVIEW</p>*/}
           <h1>Dashboard</h1>
           <p className="page-description">
-            Here's what's happening with your tasks.
+            Task Summary.
           </p>
         </div>
         <Link to="/tasks" className="primary-button">
