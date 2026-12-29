@@ -143,10 +143,10 @@ export default function Tasks() {
     <div className="page-container">
       <header className="page-header">
         <div>
-          <p className="eyebrow">WORKSPACE</p>
+          {/*<p className="eyebrow">WORKSPACE</p>*/}
           <h1>All tasks</h1>
           <p className="page-description">
-            Organize, track and manage your work.
+            Manage your work.
           </p>
         </div>
         <button className="primary-button" onClick={openCreateForm}>
