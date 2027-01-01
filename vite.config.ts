@@ -4,10 +4,9 @@ import { defineConfig } from 'vitest/config'
 
 // https://vite.dev/config/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
+  
+  base: '/personal-task-manager/',
+
   plugins: [react()],
   test: {
     
